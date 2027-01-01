@@ -111,6 +111,7 @@ export function buildCoverage(
         ...encodingNote(entry),
         ...languageSourceNote(entry),
       ],
+      complete: analysis ? !analysis.stoppedEarly : false,
     })
   }
 

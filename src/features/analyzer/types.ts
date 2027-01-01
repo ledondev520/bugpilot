@@ -67,6 +67,8 @@ export interface FileCoverage {
   tiers: CoverageTier[]
   skipReason: string | null
   notes: string[]
+  /** False when the per-file budget stopped before all applicable rules ran. */
+  complete?: boolean
 }
 
 /** Present only when the upload stopped early and what was read was kept. */
