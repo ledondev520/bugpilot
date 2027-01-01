@@ -1055,6 +1055,7 @@ export function AnalyzeResults({
                     <span className="badge badge--muted">{sanitizeForDisplay(entry.languageLabel)}</span>
                     {entry.status === 'analysed' ? (
                       <span className="field-hint">
+                        {entry.complete === false ? 'Partial · ' : ''}
                         {formatBytes(entry.bytes)} · {entry.findings} finding
                         {entry.findings === 1 ? '' : 's'}
                       </span>
